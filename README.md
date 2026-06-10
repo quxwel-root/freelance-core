@@ -1,0 +1,1 @@
+A high-performance, production-ready backend core for a freelance platform built with Spring Boot 3 and Java 21. Features an optimized PostgreSQL database layer with Flyway migrations, Redis caching, RabbitMQ event-driven messaging, and robust validation architecture.
