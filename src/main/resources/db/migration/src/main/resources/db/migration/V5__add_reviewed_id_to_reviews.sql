@@ -1,0 +1,1 @@
+ALTER TABLE reviews ADD COLUMN reviewed_id BIGINT NOT NULL;

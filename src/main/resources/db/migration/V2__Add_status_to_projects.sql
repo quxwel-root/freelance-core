@@ -1,0 +1,5 @@
+
+ALTER TABLE projects ADD COLUMN status VARCHAR(20) NOT NULL DEFAULT 'OPEN';
+
+ALTER TABLE bids ADD COLUMN status VARCHAR(20) NOT NULL DEFAULT 'PENDING';
+CREATE INDEX idx_bids_project_id ON bids(project_id);
